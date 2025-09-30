@@ -1,0 +1,6 @@
+{
+  "name": "exercise/ex01_2",
+  "require": {
+    "monolog/monolog": ">2.2.0 <=2.3.5"
+  }
+}

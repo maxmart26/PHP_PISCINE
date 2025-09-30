@@ -1,0 +1,7 @@
+{
+    "name": "exercise/ex02",
+    "description": "PHPUnit dev requirement test",
+    "require-dev": {
+        "phpunit/phpunit": "^10"
+    }
+}
